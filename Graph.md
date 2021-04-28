@@ -1,0 +1,1 @@
+A graph is abstracted from one or more nodes (and optionally edges/other graphs).
