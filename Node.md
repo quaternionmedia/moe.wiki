@@ -1,0 +1,1 @@
+A node is the representation of data, specifically json.
