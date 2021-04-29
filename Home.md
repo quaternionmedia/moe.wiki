@@ -11,7 +11,7 @@ Moe stands for Meticulous Oversight Engine, and was started because of the overw
 * Function - An executable graph
 * Collection - A graph with only undirected edges
 * [Abstraction](https://github.com/quaternionmedia/moe/wiki/Abstraction) - a function to create a graph from nodes and edges
-* [Functionalization](https://github.com/quaternionmedia/moe/wiki/Functionalization) - the process of 
+* [Functionalization](https://github.com/quaternionmedia/moe/wiki/Functionalization) - the process of making a graph executable
 
 ## Examples
 * Calculator
