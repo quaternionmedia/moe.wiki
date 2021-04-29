@@ -1,7 +1,7 @@
 # M.O.E.
 Welcome to the moe wiki!
 
-The Meticulous Oversight Engine was started because of the overwhelming amount of complexity in tracking systems and graphs.
+The Meticulous Oversight Engine was started because of the overwhelming amount of complexity in tracking systems.
 
 It is to be used in any modern browser, and relies heavily on mouse or touch input. 
 
