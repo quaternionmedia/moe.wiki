@@ -5,7 +5,7 @@ Moe stands for Meticulous Oversight Engine, and was started because of the overw
 
 ## Definitions
 * [Node](https://github.com/quaternionmedia/moe/wiki/Node)
-* Edge
+* [Edge](https://github.com/quaternionmedia/moe/wiki/Edge)
 * Graph
 * Group
 * Function
