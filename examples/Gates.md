@@ -1,12 +1,12 @@
 # Logic Gates
 Logic gates are task functions defined by truth tables specific to boolean logic.
 
-Single input gates
+### Single input gates
 
 * Buffer - binary implementation of pass function
 * Not - binary implementation of task function
 
-Two input gates
+### Two input gates
 * And
 * Or
 * Nand
@@ -16,7 +16,7 @@ Two input gates
 
 
 
-Making a Buffer gate:
+## Making a Buffer gate:
 0. Right click on bg, add new node
 1. edit node name to buffer gate
 2. Abstract that node into a graph
@@ -25,7 +25,8 @@ Making a Buffer gate:
 5. Evaluate function
 6. Receive 1 from output node
 
-Making a Not gate:
+## Making a Not gate:
+
 0. Right click on bg, add new node
 1. edit node name to binary not gate
 2. Abstract that node into a graph
@@ -41,7 +42,8 @@ Making a Not gate:
 6. Evaluate function
 7. Receive 1 from output node
 
-Making an And gate:
+## Making an And gate:
+
 0. Right click on bg, add new node
 1. edit node name to and gate
 2. Abstract that node into a graph
