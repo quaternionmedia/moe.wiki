@@ -18,6 +18,7 @@ Menu when clicked on node/edge/graph:
   - name
   - data
   - duplicate
+  - (edge) weight
   - delete
 2. Abstract
   - (graph) functionalize
