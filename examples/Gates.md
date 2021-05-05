@@ -31,10 +31,12 @@ Making a Not gate:
 2. Abstract that node into a graph
 3. Functionalize that graph as a task type
 4. Define task as mapping:
+
 | Input | Output |
 | ------| -------|
 | 0     | 1      |
 | 1     | 0      |
+
 5. Enter 0 to input node
 6. Evaluate function
 7. Receive 1 from output node
@@ -45,12 +47,14 @@ Making an And gate:
 2. Abstract that node into a graph
 3. Functionalize that graph as a task type
 4. Define task as mapping:
+
 | Input | Output |
 | ------| -------|
 | (0, 0)| 1      |
 | (0, 1)| 0      |
 | (1, 0)| 0      |
 | (1, 1)| 1      |
+
 5. Enter (0, 0) to input node
 6. Evaluate function
 7. Receive 1 from output node
