@@ -6,11 +6,11 @@ Menu when clicked on bg:
 1. Edit
   - New node
   - New edge
-2. Config
+2. Abstract
+  - New Graph
+3. Config
   - layout
   - appearance
-3. Abstract
-  - New Graph
 
 
 Menu when clicked on node/edge/graph:
@@ -19,9 +19,9 @@ Menu when clicked on node/edge/graph:
   - data
   - duplicate
   - delete
-2. Config
+2. Abstract
+  - (graph) functionalize
+  - (function) evaluate
+3. Config
   - appearance
   - layout
-3. Abstract
-  - functionalize
-  - evaluate
