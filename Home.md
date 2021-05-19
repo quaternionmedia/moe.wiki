@@ -1,7 +1,7 @@
 # M.O.E.
 Welcome to the moe wiki!
 
-The Meticulous Oversight Engine was started because of the overwhelming amount of complexity in tracking systems.
+The Meticulous Oversight Engine was inspired by the overwhelming complexity involved in systems.
 
 It is to be used in any modern browser, and relies heavily on mouse or touch input.
 
@@ -22,7 +22,7 @@ It is to be used in any modern browser, and relies heavily on mouse or touch inp
 When triggered (defaulted to right click/long tap), the radial menu will display clickable slices representing available functions
 
 ## Examples
-* [Calculator](https://github.com/quaternionmedia/moe/wiki/Node)
+* [Calculator](https://github.com/quaternionmedia/moe/wiki/Calculator)
 * Graphical EQ
 * Chess
 * Python script

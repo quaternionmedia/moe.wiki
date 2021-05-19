@@ -9,8 +9,8 @@ Menu when clicked on bg:
 2. Abstract
   - New Graph
 3. Config
-  - layout
   - appearance
+  - layout
 
 
 Menu when clicked on node/edge/graph:
@@ -18,10 +18,10 @@ Menu when clicked on node/edge/graph:
   - name
   - data
   - duplicate
-  - (edge) weight
   - delete
-2. Abstract
-  - (graph) functionalize
+2. Abstraction
+  - abstract
+  - (edge, graph) functionalize
   - (function) evaluate
 3. Config
   - appearance
